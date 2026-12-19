@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Shejal Shinde | Web Developer Portfolio</title>
+<meta name="description" content="Shejal Shinde is a BCA student and aspiring full stack developer building responsive websites with HTML, CSS, JavaScript and MySQL.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f8fb;--surface:#ffffff;--ink:#0B1F3A;--muted:#52627a;--line:#dde3ec;--accent:#0B1F3A;--accent-ink:#ffffff;--soft:#e8edf5}
+@media(prefers-color-scheme:dark){:root{--bg:#07142a;--surface:#0d2040;--ink:#f3f5fa;--muted:#a9b6cc;--line:#1d3358;--accent:#D4AF37;--accent-ink:#07142a;--soft:#11284a}}
+*{margin:0;padding:0;box-sizing:border-box}
+:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font-family:'Work Sans',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65;font-size:16px}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+.wrap{width:min(1080px,92%);margin:auto}
+h1,h2,h3{font-family:'Anton',Impact,sans-serif;font-weight:400;line-height:1.1}h2{text-transform:uppercase;letter-spacing:.01em}
+header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav{display:flex;justify-content:space-between;align-items:center;min-height:68px}
+.logo{font-family:'Anton',Impact,sans-serif;font-size:24px;letter-spacing:.05em;text-transform:uppercase;color:var(--accent)}
+.links{display:flex;gap:26px;list-style:none;font-size:15px;color:var(--muted)}
+.links a:hover{color:var(--accent)}
+.menu{display:none;background:none;border:1px solid var(--line);color:var(--ink);border-radius:8px;padding:6px 12px;font-size:15px;cursor:pointer;font-family:inherit}
+.hero{padding:80px 0 90px}
+.hero .wrap{display:grid;grid-template-columns:1.4fr 1fr;gap:56px;align-items:center}
+.status{display:inline-flex;align-items:center;gap:8px;background:var(--soft);color:var(--accent);padding:6px 14px;border-radius:99px;font-size:14px;font-weight:500}
+.status i{width:8px;height:8px;border-radius:50%;background:#1fa971;animation:pulse 2.4s ease-out 3}
+@keyframes pulse{0%{box-shadow:0 0 0 0 #1fa97166}100%{box-shadow:0 0 0 10px #1fa97100}}
+h1{font-size:clamp(68px,13vw,140px);line-height:.92;margin:22px 0 14px;letter-spacing:.01em;text-transform:uppercase}.role{font-size:clamp(20px,2.4vw,26px);font-weight:500;margin-bottom:14px}
+.lead{color:var(--muted);font-size:18px;max-width:560px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}
+.btn{display:inline-block;padding:12px 24px;border-radius:10px;font-weight:600;font-size:15px;border:1.5px solid var(--accent);transition:background .2s,color .2s}
+.btn.p{background:var(--accent);color:var(--accent-ink)}
+.btn.p:hover{filter:brightness(1.1)}
+.btn.o{color:var(--accent)}
+.btn.o:hover{background:var(--soft)}
+.frame{position:relative;justify-self:center;width:min(100%,340px);padding:14px;margin:0 14px 14px 0}
+.frame::before{content:"";position:absolute;inset:0;background:#D4AF37;border-radius:26px;transform:translate(16px,16px);z-index:0}
+.frame::after{content:"";position:absolute;width:96px;height:96px;left:-16px;top:-16px;background-image:radial-gradient(#D4AF37 2px,transparent 2px);background-size:14px 14px;z-index:0}
+.photo{position:relative;z-index:1;aspect-ratio:4/5;border-radius:16px;overflow:hidden;background:var(--surface);border:6px solid #fff;box-shadow:0 20px 44px #0a1f3a59}
+.tag{position:absolute;z-index:2;left:-6px;bottom:38px;background:#D4AF37;color:#0B1F3A;padding:10px 16px;border-radius:10px;font-size:14px;font-weight:600;line-height:1.35;box-shadow:0 12px 26px #0a1f3a59}
+.tag span{display:block;font-weight:400;font-size:12.5px;opacity:.9}
+
+.hero{background:#0B1F3A;color:#fff;position:relative;overflow:hidden;padding:70px 0 90px}
+.hero::before{content:"";position:absolute;right:-140px;top:-120px;width:560px;height:560px;border-radius:50%;background:#12305a}
+.hero .wrap{position:relative}
+.hero h1{color:#fff}
+.hero .status{background:#ffffff1a;color:#E8C766}
+.hero .lead{color:#c9d3e4}
+.hero .btn{border-color:#D4AF37}
+.hero .btn.p{background:#D4AF37;color:#0B1F3A}
+.hero .btn.o{color:#fff}
+.hero .btn.o:hover{background:#ffffff1a}
+.hero .photo{border-color:#0B1F3A;box-shadow:0 0 0 3px #D4AF37,0 20px 44px #00000066}
+.marq{background:#07142a;overflow:hidden;border-block:1px solid #D4AF37}
+.track{display:flex;width:max-content;animation:mq 30s linear infinite}
+.track span{font-family:'Anton',Impact,sans-serif;font-size:22px;letter-spacing:.06em;text-transform:uppercase;color:#fff;padding:14px 0 14px 28px}
+.track span::after{content:"\2726";margin-left:28px;color:#D4AF37}
+@keyframes mq{to{transform:translateX(-50%)}}
+.btn:hover{transform:translateX(4px)}
+.head h2::after{content:"";display:block;width:56px;height:4px;background:#D4AF37;margin-top:12px}
+.contact h2::after{margin-inline:auto}
+.feature .r li{border-bottom-color:#D4AF3766}
+.badge{border-color:#B8932A;color:#8a6d10}
+@media(prefers-color-scheme:dark){.badge{color:#D4AF37;border-color:#D4AF37}}
+@keyframes inL{from{opacity:0;transform:translateX(-70px)}to{opacity:1;transform:none}}
+@keyframes inR{from{opacity:0;transform:translateX(70px)}to{opacity:1;transform:none}}
+.hero .wrap>div:first-child{animation:inL .9s cubic-bezier(.2,.7,.2,1) both}
+.frame{animation:inR .9s .15s cubic-bezier(.2,.7,.2,1) both}
+.js .rv{opacity:0;transform:translateX(-56px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}
+.js .rv.r{transform:translateX(56px)}
+.js .rv.in{opacity:1;transform:none}
+.photo img{width:100%;height:100%;object-fit:cover;object-position:center 30%;display:block}
+section{padding:80px 0}
+.alt{background:var(--surface);border-block:1px solid var(--line)}
+.head{max-width:620px;margin-bottom:44px}
+.head h2{font-size:clamp(30px,4vw,40px);margin-bottom:10px}
+.head p{color:var(--muted)}
+.about{display:grid;grid-template-columns:1.3fr 1fr;gap:56px}
+.about p{color:var(--muted);margin-bottom:16px;max-width:62ch}
+.facts{list-style:none;border-top:1px solid var(--line)}
+.facts li{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px solid var(--line);font-size:15px}
+.facts span{color:var(--muted)}
+.facts b{font-weight:500;text-align:right}
+.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:32px 28px}
+.skills h3{font-size:19px;margin-bottom:10px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{background:var(--surface);border:1px solid var(--line);padding:4px 12px;border-radius:8px;font-size:14px}
+.alt .chips span{background:var(--bg)}
+.feature{display:grid;grid-template-columns:1fr 1fr;gap:0;border:1px solid var(--line);border-radius:20px;overflow:hidden;background:var(--surface);margin-bottom:40px}
+.feature .l{padding:40px}
+.feature .r{background:var(--accent);color:var(--accent-ink);padding:40px}
+.feature h3{font-size:30px;margin:12px 0}
+.feature p{color:var(--muted)}
+.feature .r h4{font-family:'Anton',Impact,sans-serif;font-size:19px;margin-bottom:14px}
+.feature .r ul{list-style:none}
+.feature .r li{padding:9px 0;border-bottom:1px solid #ffffff3a;font-size:15px}
+.feature .r li:last-child{border:0}
+.badge{display:inline-block;border:1px solid var(--accent);color:var(--accent);border-radius:99px;padding:3px 12px;font-size:13px;font-weight:500}
+.rows{border-top:1px solid var(--line)}
+.row{display:grid;grid-template-columns:1fr 1.6fr auto;gap:28px;align-items:center;padding:26px 0;border-bottom:1px solid var(--line)}
+.row h3{font-size:21px}
+.row p{color:var(--muted);font-size:15px;margin-bottom:10px}
+.row .chips span{font-size:13px;padding:2px 10px}
+.link{color:var(--accent);font-weight:600;font-size:15px;white-space:nowrap}
+.link:hover{text-decoration:underline}
+.edu{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.edu div{border-left:3px solid var(--accent);padding:4px 0 4px 22px}
+.edu h3{font-size:20px;margin-bottom:4px}
+.edu p{color:var(--muted);font-size:15px}
+.edu .m{color:var(--ink);font-weight:500;margin-top:8px}
+.certs{list-style:none;border-top:1px solid var(--line)}
+.certs li{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;padding:18px 0;border-bottom:1px solid var(--line)}
+.certs b{font-weight:500}
+.certs span{color:var(--muted);font-size:15px}
+.contact{text-align:center;max-width:640px;margin:auto}
+.contact h2{font-size:clamp(32px,5vw,46px);margin-bottom:14px}
+.contact p{color:var(--muted)}
+.contact .cta{justify-content:center}
+.mail{display:block;margin-top:24px;color:var(--accent);font-weight:500;overflow-wrap:anywhere}
+footer{padding:28px 0;border-top:1px solid var(--line);color:var(--muted);font-size:14px;text-align:center}
+@media(max-width:860px){
+.menu{display:block}
+.links{display:none;position:absolute;top:68px;left:0;right:0;background:var(--surface);border-bottom:1px solid var(--line);flex-direction:column;gap:0;padding:8px 4%}
+.links.open{display:flex}
+.links a{display:block;padding:12px 0}
+.hero .wrap,.about,.feature,.edu{grid-template-columns:1fr}
+.hero{padding:48px 0 60px}
+.frame{order:-1;width:min(100%,280px)}
+.skills{grid-template-columns:1fr 1fr}
+.row{grid-template-columns:1fr;gap:10px}
+.feature .l,.feature .r{padding:28px}
+section{padding:60px 0}}
+@media(max-width:520px){.skills{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important}.js .rv{opacity:1!important;transform:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav aria-label="Main">
+<a class="logo" href="#home">Shejal Shinde</a>
+<button class="menu" id="menu" aria-expanded="false" aria-controls="links">Menu</button>
+<ul class="links" id="links">
+<li><a href="#about">About</a></li><li><a href="#skills">Skills</a></li><li><a href="#projects">Projects</a></li><li><a href="#education">Education</a></li><li><a href="#certificates">Certificates</a></li><li><a href="#contact">Contact</a></li>
+</ul></nav></div></header>
+
+<main id="home">
+<div class="hero"><div class="wrap">
+<div>
+<span class="status"><i></i>Open to internships and entry-level roles</span>
+<h1>Shejal<br>Shinde</h1><p class="role">I build clean, responsive websites.</p>
+<p class="lead">I’m Shejal Shinde, a BCA student training to become a full stack developer. I work with HTML, CSS, JavaScript and MySQL, and I’m building a full-stack e-commerce site as my main project.</p>
+<div class="cta"><a class="btn p" href="#projects">See my projects</a><a class="btn o" href="#contact">Contact me</a></div>
+</div>
+<div class="frame"><div class="photo"><img src="images/shejal.jpg" alt="Portrait of Shejal Shinde" width="540" height="675"></div><div class="tag">BCA Student<span>Aspiring Full Stack Developer</span></div></div>
+</div></div>
+
+<div class="marq" aria-hidden="true"><div class="track"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Bootstrap</span><span>Python</span><span>Java</span><span>MySQL</span><span>Git</span><span>Figma</span><span>UI/UX</span><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Bootstrap</span><span>Python</span><span>Java</span><span>MySQL</span><span>Git</span><span>Figma</span><span>UI/UX</span></div></div>
+
+<section id="about" class="alt"><div class="wrap about">
+<div>
+<div class="head" style="margin-bottom:24px"><h2>About me</h2></div>
+<p>I’m a Bachelor of Computer Applications student at KLE’s SSMS BCA College, Athani. I enjoy turning an idea into a working page, and I learn best by building real projects.</p>
+<p>My interests are web development, Python, UI/UX design and database management. My goal is to build useful, accessible and responsive websites as a full stack developer.</p>
+</div>
+<ul class="facts">
+<li><span>Studying</span><b>BCA, 2024 to 2027</b></li>
+<li><span>College</span><b>KLE’s SSMS BCA College, Athani</b></li>
+<li><span>Focus</span><b>Full stack web development</b></li>
+<li><span>Interests</span><b>Python, UI/UX, databases</b></li>
+</ul>
+</div></section>
+
+<section id="skills"><div class="wrap">
+<div class="head"><h2>Skills</h2><p>The tools I use to design, build and ship projects.</p></div>
+<div class="skills">
+<div><h3>Web development</h3><div class="chips"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Bootstrap</span></div></div>
+<div><h3>Programming</h3><div class="chips"><span>Python</span><span>Java</span><span>C</span><span>C#</span><span>PHP</span></div></div>
+<div><h3>Databases</h3><div class="chips"><span>SQL</span><span>MySQL</span></div></div>
+<div><h3>Tools</h3><div class="chips"><span>VS Code</span><span>Git</span><span>GitHub</span></div></div>
+<div><h3>Design</h3><div class="chips"><span>Figma</span><span>UI/UX design</span></div></div>
+<div><h3>Working style</h3><div class="chips"><span>Problem solving</span><span>Teamwork</span><span>Communication</span></div></div>
+</div></div></section>
+
+<section id="projects" class="alt"><div class="wrap">
+<div class="head"><h2>Projects</h2><p>What I’ve built while learning, and what I’m building next.</p></div>
+
+<article class="feature">
+<div class="l">
+<span class="badge">In progress</span>
+<h3>E-commerce website</h3>
+<p>A full-stack online store where customers browse products, manage a cart and place orders, with data stored in a database.</p>
+<div class="cta"><a class="btn p" href="https://github.com/shindeshejal784-dotcom" target="_blank" rel="noopener">View on GitHub</a></div>
+</div>
+<div class="r">
+<h4>What it covers</h4>
+<ul><li>Product listing and product pages</li><li>Shopping cart and checkout flow</li><li>Database-backed products and orders</li><li>Responsive layout for phone and desktop</li></ul>
+</div>
+</article>
+
+<div class="rows">
+<div class="row"><h3>Data analysis projects</h3><div><p>Data analysis notebooks with Python, Pandas and data visualization.</p><div class="chips"><span>Python</span><span>Pandas</span><span>Jupyter</span></div></div><a class="link" href="https://github.com/shindeshejal784-dotcom/project1" target="_blank" rel="noopener">View code</a></div>
+<div class="row"><h3>Student task manager</h3><div><p>A task manager for students with due dates to plan and finish work on time.</p><div class="chips"><span>JavaScript</span></div></div><a class="link" href="https://github.com/shindeshejal784-dotcom/Student-Task-Manager" target="_blank" rel="noopener">View code</a></div>
+<div class="row"><h3>Student management system</h3><div><p>A student management project built with HTML.</p><div class="chips"><span>HTML</span></div></div><a class="link" href="https://github.com/shindeshejal784-dotcom/Student-Management-System" target="_blank" rel="noopener">View code</a></div>
+<div class="row"><h3>Personal portfolio</h3><div><p>A responsive site that presents my profile, education, skills and projects.</p><div class="chips"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></div><a class="link" href="https://github.com/shindeshejal784-dotcom/port-folio" target="_blank" rel="noopener">View code</a></div>
+</div>
+</div></section>
+
+<section id="education"><div class="wrap">
+<div class="head"><h2>Education</h2></div>
+<div class="edu">
+<div><h3>Bachelor of Computer Applications</h3><p>KLE’s SSMS BCA College, Athani</p><p class="m">2024 to 2027 · 69.7%</p></div>
+<div><h3>Pre-University Course</h3><p>JA Comp PU College, Athani</p><p class="m">2023 to 2024 · 69.84%</p></div>
+</div></div></section>
+
+<section id="certificates" class="alt"><div class="wrap">
+<div class="head"><h2>Certificates</h2></div>
+<ul class="certs">
+<li><b>Frontend and Backend Development</b><span>Seminarroom Education Pvt Ltd, Bengaluru</span></li>
+<li><b>UI/UX Design</b><span>Seminarroom Education Pvt Ltd, Bengaluru</span></li>
+<li><b>Back-End Development</b><span>Seminarroom Education Pvt Ltd, Bengaluru</span></li>
+</ul></div></section>
+
+<section id="contact"><div class="wrap contact">
+<h2>Let’s work together</h2>
+<p>I’m looking for internships and entry-level web development opportunities. Send me a message and I’ll reply soon.</p>
+<div class="cta"><a class="btn p" href="mailto:shindeshejal784@gmail.com">Send an email</a><a class="btn o" href="https://www.linkedin.com/in/shejal-shinde-83a69b326/" target="_blank" rel="noopener">LinkedIn</a><a class="btn o" href="https://github.com/shindeshejal784-dotcom" target="_blank" rel="noopener">GitHub</a></div>
+<a class="mail" href="mailto:shindeshejal784@gmail.com">shindeshejal784@gmail.com</a>
+</div></section>
+</main>
+
+<footer><div class="wrap">© 2026 Shejal Shinde</div></footer>
+
+<script>
+var b=document.getElementById('menu'),l=document.getElementById('links');
+function close(){l.classList.remove('open');b.setAttribute('aria-expanded','false')}
+b.addEventListener('click',function(){var o=l.classList.toggle('open');b.setAttribute('aria-expanded',o)});
+l.querySelectorAll('a').forEach(function(a){a.addEventListener('click',close)});
+if('IntersectionObserver' in window){
+ document.documentElement.classList.add('js');
+ var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.15});
+ document.querySelectorAll('.head,.about>div,.skills>div,.feature,.row,.edu>div,.certs li,.contact').forEach(function(el,i){
+  el.classList.add('rv');if(i%2)el.classList.add('r');
+  el.style.transitionDelay=((i%3)*90)+'ms';io.observe(el)})
+}
+</script>
+</body>
+</html>
